@@ -1,0 +1,8 @@
+pluginManagement {
+    repositories { gradlePluginPortal(); google(); mavenCentral() }
+}
+dependencyResolution {
+    repositories { google(); mavenCentral() }
+}
+rootProject.name = 'StudyLeague'
+include ':app'
